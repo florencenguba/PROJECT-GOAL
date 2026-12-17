@@ -6,7 +6,12 @@ body {
     color: rgb(140, 104, 57);
     gap: 20px;
     align-items: center;
+
 }
+header {
+    padding-top: 120px;
+}
+
  ul {
     list-style: none;
     padding: 0;
@@ -69,5 +74,32 @@ display: inline-block;
 }
 
 nav {
-    color: black;
+    background-color: rgb(95, 72, 29);
+    padding: 50px;
+    position: fixed;
+    top: 0;
+
+    
+    width: 100%;
+    
 }
+nav a {
+    margin-right: 10px;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+    
+}
+
+.icon img {
+    border-radius: 100%;
+    border: solid yellow;
+}
+    
+
+
